@@ -4,190 +4,315 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090909">
-<meta name="description" content="AQ Apparel by AQ Enterprises - Custom corporate T-shirts, hoodies, uniforms and caps.">
-<title>AQ Apparel | AQ Enterprises</title>
+<meta name="description" content="AQ Apparel by AQ Enterprises - Premium custom printed T-shirts, hoodies, uniforms and promotional apparel.">
+<title>AQ APPAREL | AQ ENTERPRISES</title>
+
 <style>
-:root{--bg:#090909;--panel:#151515;--gold:#c9a45c;--white:#f7f5f0}
+:root{
+--bg:#090909;
+--panel:#171717;
+--gold:#c9a45c;
+--white:#ffffff;
+--muted:#b5b5b5;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.6}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,92%);margin:auto}
-header{position:sticky;top:0;background:#090909f5;border-bottom:1px solid #44351e;z-index:10}
-.nav{height:75px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-size:23px;font-weight:900;letter-spacing:2px}
-.brand span{color:var(--gold)}
-.brand small{display:block;font-size:9px;color:#aaa;letter-spacing:3px}
-nav{display:flex;gap:22px;font-size:13px}
-nav a:hover{color:var(--gold)}
-.btn{display:inline-block;padding:12px 20px;background:var(--gold);color:#111;font-size:12px;font-weight:bold;border-radius:3px}
-.hero{min-height:520px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;padding:65px 0}
-.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:bold}
-h1{font-size:clamp(42px,6vw,72px);line-height:1.05;margin:15px 0}
-h1 em{color:var(--gold);font-style:normal}
-.hero p{color:#bbb;font-size:16px}
-.hero-art{height:390px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,#594625,#17130d 65%,#090909);border:1px solid #594625}
-.shirt{width:240px;height:270px;background:linear-gradient(110deg,#444,#090909 70%,#333);clip-path:polygon(27% 0,39% 8%,61% 8%,73% 0,100% 20%,84% 43%,75% 35%,75% 100%,25% 100%,25% 35%,16% 43%,0 20%);position:relative;filter:drop-shadow(0 20px 15px #000)}
-.shirt:after{content:"AQ APPAREL";position:absolute;top:45%;left:0;right:0;text-align:center;color:var(--gold);font-weight:bold;letter-spacing:2px}
-.strip{text-align:center;padding:18px;color:var(--gold);border-block:1px solid #44351e;font-size:11px;letter-spacing:2px}
-section{padding:70px 0}
-.section-head{text-align:center;margin-bottom:35px}
-.section-head h2{font-size:36px;margin:8px}
-.section-head p{color:#aaa}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.product{background:var(--panel);border:1px solid #3b3020}
-.product-visual{height:190px;background:radial-gradient(circle,#44351f,#151515 70%);display:flex;align-items:center;justify-content:center}
-.garment{width:130px;height:145px;background:linear-gradient(110deg,#444,#080808 70%,#333);clip-path:polygon(27% 0,39% 8%,61% 8%,73% 0,100% 20%,84% 43%,75% 35%,75% 100%,25% 100%,25% 35%,16% 43%,0 20%);filter:drop-shadow(0 10px 10px #000)}
-.cap{width:140px;height:80px;border-radius:50%;background:linear-gradient(120deg,#555,#111);position:relative}
-.product-info{padding:18px}
-.product-info h3{margin:0 0 5px;font-size:18px}
-.product-info p{font-size:13px;color:#aaa;min-height:40px}
-.product-info a{color:var(--gold);font-size:12px;font-weight:bold}
-.why{background:#111;border-block:1px solid #44351e}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feature{padding:23px;border:1px solid #44351e;background:#171717}
-.feature b{color:var(--gold)}
-.feature p{font-size:13px;color:#aaa}
-.process{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.step{border-top:1px solid var(--gold);padding:15px}
-.step strong{font-size:25px;color:var(--gold)}
-.step p{font-size:13px;color:#aaa}
-.cta{text-align:center;padding:55px 20px;background:linear-gradient(120deg,#332514,#111);border:1px solid #594625}
-.cta h2{font-size:35px}
-.cta p{color:#ccc}
-footer{padding:30px 0;border-top:1px solid #44351e;text-align:center;color:#aaa;font-size:13px}
-.wa-float{position:fixed;right:17px;bottom:18px;background:#20a653;color:white;padding:13px 19px;border-radius:30px;font-size:13px;font-weight:bold;z-index:20}
-@media(max-width:760px){
-nav{display:none}
-.hero{grid-template-columns:1fr;padding:45px 0}
-.hero-art{height:300px}
-.products{grid-template-columns:repeat(2,1fr)}
-.features{grid-template-columns:1fr}
-.process{grid-template-columns:repeat(2,1fr)}
+body{
+margin:0;
+background:var(--bg);
+color:var(--white);
+font-family:Arial,sans-serif;
 }
-@media(max-width:480px){
-.products{grid-template-columns:1fr}
-.nav-cta{font-size:10px;padding:9px}
+a{text-decoration:none;color:inherit}
+header{
+background:#111;
+border-bottom:1px solid #393025;
+padding:18px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:10;
+}
+.logo{
+color:var(--gold);
+font-size:25px;
+font-weight:900;
+letter-spacing:3px;
+}
+.logo small{
+display:block;
+font-size:10px;
+color:white;
+letter-spacing:4px;
+text-align:center;
+}
+nav a{
+margin-left:18px;
+font-size:13px;
+}
+nav a:hover{color:var(--gold)}
+.hero{
+text-align:center;
+padding:90px 20px;
+background:linear-gradient(135deg,#171717,#080808);
+}
+.hero h1{
+font-size:45px;
+margin:0 0 15px;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{
+color:var(--muted);
+line-height:1.7;
+}
+.btn{
+display:inline-block;
+background:var(--gold);
+color:#111;
+padding:14px 25px;
+border-radius:5px;
+font-weight:bold;
+margin-top:18px;
+}
+.btn:hover{background:#e2c17d}
+section{padding:55px 5%}
+.heading{
+text-align:center;
+margin-bottom:35px;
+}
+.heading h2{
+color:var(--gold);
+font-size:30px;
+}
+.heading p{color:var(--muted)}
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+}
+.card{
+background:var(--panel);
+border:1px solid #333;
+border-radius:10px;
+overflow:hidden;
+transition:.3s;
+}
+.card:hover{
+transform:translateY(-5px);
+border-color:var(--gold);
+}
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+background:#222;
+}
+.card-content{padding:18px}
+.card h3{
+color:var(--gold);
+margin:0 0 10px;
+}
+.card p{
+color:var(--muted);
+font-size:14px;
+line-height:1.5;
+}
+.order{
+display:inline-block;
+margin-top:10px;
+color:var(--gold);
+font-weight:bold;
+}
+.about{
+background:#151515;
+text-align:center;
+}
+.about p{
+max-width:750px;
+margin:auto;
+color:var(--muted);
+line-height:1.8;
+}
+.features{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:25px;
+}
+.feature{
+border:1px solid var(--gold);
+padding:15px 22px;
+border-radius:6px;
+color:var(--gold);
+}
+.contact{text-align:center}
+.contact p{color:var(--muted)}
+footer{
+background:#111;
+padding:25px;
+text-align:center;
+color:#aaa;
+font-size:13px;
+border-top:1px solid #333;
+}
+.whatsapp{
+position:fixed;
+right:18px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+font-weight:bold;
+z-index:20;
+box-shadow:0 3px 12px #000;
+}
+@media(max-width:600px){
+header{flex-direction:column;gap:15px}
+nav a{margin:0 7px;font-size:12px}
+.hero h1{font-size:34px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="wrap nav">
-<a class="brand" href="#"><span>AQ</span> APPAREL<small>BY AQ ENTERPRISES</small></a>
+<div class="logo">
+AQ APPAREL
+<small>BY AQ ENTERPRISES</small>
+</div>
 <nav>
+<a href="#home">Home</a>
 <a href="#products">Products</a>
-<a href="#why">Why AQ</a>
-<a href="#process">How to Order</a>
+<a href="#about">About</a>
 <a href="#contact">Contact</a>
 </nav>
-<a class="btn nav-cta" href="https://wa.me/918595999850">WhatsApp Us</a>
-</div>
 </header>
 
-<main>
-<div class="wrap hero">
-<div>
-<div class="eyebrow">CUSTOM CORPORATE APPAREL</div>
-<h1>YOUR BRAND.<br><em>YOUR STYLE.</em></h1>
-<p>Make your team stand out with custom printed T-shirts, polos, hoodies and more. Quality apparel finished with your company logo.</p>
-<a class="btn" href="https://wa.me/918595999850?text=Hello%20AQ%20Apparel%2C%20I%20want%20a%20quotation.">GET A QUOTE ON WHATSAPP</a>
-<p style="color:#c9a45c;font-size:12px">BULK ORDERS WELCOME • MOQ STARTS AT 10 PIECES</p>
-</div>
-<div class="hero-art"><div class="shirt"></div></div>
-</div>
-
-<div class="strip">CORPORATE WEAR • CUSTOM PRINTING • BULK ORDERS • BRAND MERCHANDISE</div>
+<section class="hero" id="home">
+<h1>WEAR YOUR <span>IDENTITY</span></h1>
+<p>Premium Custom Apparel & Corporate Printing</p>
+<p>T-Shirts | Hoodies | Uniforms | Caps | Sweatshirts</p>
+<a class="btn" href="#products">EXPLORE PRODUCTS</a>
+</section>
 
 <section id="products">
-<div class="wrap">
-<div class="section-head">
-<div class="eyebrow">WHAT WE MAKE</div>
-<h2>Apparel for your brand</h2>
-<p>Choose your product and enquire directly on WhatsApp.</p>
+<div class="heading">
+<h2>OUR COLLECTION</h2>
+<p>Premium quality apparel for your brand and business.</p>
 </div>
 
 <div class="products">
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Round Neck T-Shirts</h3><p>Everyday branded tees for teams, events and promotions.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Round%20Neck%20T-shirts">ENQUIRE ON WHATSAPP →</a></div></article>
 
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Polo T-Shirts</h3><p>Smart corporate T-shirts with company logos.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Polo%20T-shirts">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Hoodies</h3><p>Custom hoodies for staff, teams and merchandise.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Hoodies">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Zipper Sweatshirts</h3><p>Comfortable zip-up styles with personalised branding.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Zipper%20Sweatshirts">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Sweatshirts</h3><p>Branded crewneck sweatshirts for cooler days.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Sweatshirts">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="cap"></div></div><div class="product-info"><h3>Custom Caps</h3><p>Promotional caps with your brand identity.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Caps">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Oversized T-Shirts</h3><p>Relaxed-fit custom tees for brands and merchandise.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Oversized%20T-shirts">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Zipper Hoodies</h3><p>Custom zip-up hoodies with your company logo.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Zipper%20Hoodies">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Customized Uniforms</h3><p>Branded uniforms for staff, teams and businesses.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Uniforms">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Sports T-Shirts</h3><p>Custom team and sportswear T-shirts.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Sports%20T-shirts">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Event &amp; Team T-Shirts</h3><p>Matching printed T-shirts for events and campaigns.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Event%20T-shirts">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Printed Jackets</h3><p>Custom branded jackets for corporate teams.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Jackets">ENQUIRE ON WHATSAPP →</a></div></article>
-
-<article class="product"><div class="product-visual"><div class="garment"></div></div><div class="product-info"><h3>Customized Aprons</h3><p>Branded aprons for cafes, restaurants and teams.</p><a href="https://wa.me/918595999850?text=Interested%20in%20Aprons">ENQUIRE ON WHATSAPP →</a></div></article>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600" alt="Oversize T-shirt">
+<div class="card-content">
+<h3>Oversize T-Shirts</h3>
+<p>Stylish oversized T-shirts with custom printing.</p>
+<a class="order" href="https://wa.me/918595999850?text=I%20want%20Oversize%20T-shirts">Enquire Now →</a>
 </div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600" alt="Hoodie">
+<div class="card-content">
+<h3>Hoodies</h3>
+<p>Premium hoodies with customized brand logos.</p>
+<a class="order" href="https://wa.me/918595999850?text=I%20want%20Hoodies">Enquire Now →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="Uniform">
+<div class="card-content">
+<h3>Uniforms</h3>
+<p>Professional uniforms for companies and teams.</p>
+<a class="order" href="https://wa.me/918595999850?text=I%20want%20Uniforms">Enquire Now →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600" alt="Promotional T-shirt">
+<div class="card-content">
+<h3>Promotional T-Shirts</h3>
+<p>Custom printed T-shirts for advertising and events.</p>
+<a class="order" href="https://wa.me/918595999850?text=I%20want%20Promotional%20T-shirts">Enquire Now →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1627225924765-552d49cf47ad?w=600" alt="Polo T-shirt">
+<div class="card-content">
+<h3>Polo Neck</h3>
+<p>Corporate polo T-shirts with custom branding.</p>
+<a class="order" href="https://wa.me/918595999850?text=I%20want%20Polo%20T-shirts">Enquire Now →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="Round neck T-shirt">
+<div class="card-content">
+<h3>Round Neck</h3>
+<p>Comfortable round neck T-shirts with printing.</p>
+<a class="order" href="https://wa.me/918595999850?text=I%20want%20Round%20neck%20T-shirts">Enquire Now →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600" alt="Caps">
+<div class="card-content">
+<h3>Caps</h3>
+<p>Custom logo caps for companies and promotions.</p>
+<a class="order" href="https://wa.me/918595999850?text=I%20want%20Custom%20Caps">Enquire Now →</a>
+</div>
+</div>
+
 </div>
 </section>
 
-<section class="why" id="why">
-<div class="wrap">
-<div class="section-head">
-<div class="eyebrow">WHY CHOOSE US</div>
-<h2>Why AQ Apparel?</h2>
+<section class="about" id="about">
+<div class="heading">
+<h2>ABOUT AQ ENTERPRISES</h2>
 </div>
+<p>
+AQ Apparel by AQ Enterprises provides customized apparel
+solutions for companies, businesses, events and brands.
+We offer T-shirts, hoodies, uniforms, caps and much more
+with custom logo printing.
+</p>
 <div class="features">
-<div class="feature"><b>01 • CUSTOM BRANDING</b><h3>Your Logo, Your Identity</h3><p>Custom printing and branding for your business.</p></div>
-<div class="feature"><b>02 • BULK ORDERS</b><h3>Orders Starting at 10</h3><p>Enquire about quantities and product requirements.</p></div>
-<div class="feature"><b>03 • MULTIPLE PRODUCTS</b><h3>Apparel Under One Roof</h3><p>T-shirts, hoodies, uniforms, caps and more.</p></div>
-</div>
-</div>
-</section>
-
-<section id="process">
-<div class="wrap">
-<div class="section-head"><div class="eyebrow">SIMPLE PROCESS</div><h2>How to Order</h2></div>
-<div class="process">
-<div class="step"><strong>01</strong><h3>Choose Product</h3><p>Select your apparel category.</p></div>
-<div class="step"><strong>02</strong><h3>Share Details</h3><p>Send quantity, size, colour and logo.</p></div>
-<div class="step"><strong>03</strong><h3>Get Quotation</h3><p>Discuss pricing and order details.</p></div>
-<div class="step"><strong>04</strong><h3>Confirm Order</h3><p>Finalise your custom apparel order.</p></div>
-</div>
+<div class="feature">MOQ: 10 Pieces</div>
+<div class="feature">Custom Printing</div>
+<div class="feature">Corporate Orders</div>
+<div class="feature">Pan India Enquiries</div>
 </div>
 </section>
 
-<section id="contact">
-<div class="wrap">
-<div class="cta">
-<div class="eyebrow">LET'S WORK TOGETHER</div>
-<h2>Build Your Brand With AQ</h2>
-<p>Need custom T-shirts, hoodies, uniforms or promotional apparel? Contact AQ Enterprises today.</p>
-<a class="btn" href="https://wa.me/918595999850?text=Hello%20AQ%20Enterprises%2C%20I%20want%20to%20discuss%20an%20order.">CONTACT US ON WHATSAPP</a>
-<p>8595999850</p>
-</div>
+<section class="contact" id="contact">
+<div class="heading">
+<h2>CONTACT US</h2>
+<p>Let's create something special for your brand.</p>
+<p><strong>AQ ENTERPRISES</strong></p>
+<p>WhatsApp: 8595999850</p>
+<a class="btn" href="https://wa.me/918595999850?text=Hello%20AQ%20Apparel%2C%20I%20want%20to%20enquire%20about%20your%20products.">
+CHAT ON WHATSAPP
+</a>
 </div>
 </section>
-</main>
 
 <footer>
-<div class="wrap">
-<strong style="color:#c9a45c;letter-spacing:2px">AQ APPAREL</strong>
-<p>BY AQ ENTERPRISES</p>
-<p>Custom Corporate Clothing &amp; Promotional Apparel</p>
-<p>© 2026 AQ Enterprises. All Rights Reserved.</p>
-</div>
+© 2026 AQ APPAREL | BY AQ ENTERPRISES
+<br><br>
+Premium Custom Apparel Solutions
 </footer>
 
-<a class="wa-float" href="https://wa.me/918595999850">WhatsApp Us</a>
+<a class="whatsapp" href="https://wa.me/918595999850">
+WhatsApp
+</a>
 
 </body>
 </html>
